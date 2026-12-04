@@ -17,14 +17,26 @@ response assessment.
 
 ## Featured Projects
 
-| Project | Benchmark Coverage |
-|---|---|
-| [Agent Function Calling](https://github.com/vivekiitb2708/agent-function-calling-benchmark) | 60 tool-use scenarios |
-| [Human Preference Studio](https://github.com/vivekiitb2708/human-preference-evaluation-studio) | 150 response pairs |
-| [Coding Agent Evaluation](https://github.com/vivekiitb2708/coding-agent-evaluation-lab) | 48 benchmark cases |
-| [LLM Factuality Auditor](https://github.com/vivekiitb2708/llm-factuality-auditor) | 72 benchmark cases |
-| [Chemistry STEM Benchmark](https://github.com/vivekiitb2708/chemistry-stem-reasoning-benchmark) | 120 STEM questions |
-| [Algorithmic Reasoning](https://github.com/vivekiitb2708/algorithmic-reasoning-lab) | 400 randomized comparisons |
+| Project | Live demo | Coverage |
+|---|---|---|
+| [TraceLab](https://github.com/vivekiitb2708/agent-function-calling-benchmark) | [Launch](https://vivekiitb2708.github.io/agent-function-calling-benchmark/web/) | 60 tool-use scenarios |
+| [ChemLab](https://github.com/vivekiitb2708/chemistry-stem-reasoning-benchmark) | [Launch](https://vivekiitb2708.github.io/chemistry-stem-reasoning-benchmark/web/) | 120 constructed STEM questions |
+| [PreferenceLab](https://github.com/vivekiitb2708/human-preference-evaluation-studio) | [Launch](https://vivekiitb2708.github.io/human-preference-evaluation-studio/web/) | 150 synthetic response pairs |
+| [FactLab](https://github.com/vivekiitb2708/llm-factuality-auditor) | [Launch](https://vivekiitb2708.github.io/llm-factuality-auditor/web/) | 72 structured claims |
+| [CodeLab](https://github.com/vivekiitb2708/coding-agent-evaluation-lab) | [Launch](https://vivekiitb2708.github.io/coding-agent-evaluation-lab/web/) | 48 test cases |
+| [AlgoScope](https://github.com/vivekiitb2708/algorithmic-reasoning-lab) | [Launch](https://vivekiitb2708.github.io/algorithmic-reasoning-lab/web/) | 8 algorithms, 400 seeded comparisons |
+| [RiskSignal](https://github.com/vivekiitb2708/financial-fraud-detection) | [Launch](https://vivekiitb2708.github.io/financial-fraud-detection/web/) | 30,000 simulated events |
+| [Kinetix](https://github.com/vivekiitb2708/computational-science-lab) | [Launch](https://vivekiitb2708.github.io/computational-science-lab/web/) | Euler and RK4 |
+| [DataLens](https://github.com/vivekiitb2708/python-data-analysis-lab) | [Launch](https://vivekiitb2708.github.io/python-data-analysis-lab/web/) | CSV and JSONL validation |
+| [RetailIQ](https://github.com/vivekiitb2708/retail-customer-analytics) | [Launch](https://vivekiitb2708.github.io/retail-customer-analytics/web/) | 24 simulated months |
+| [Retention Lab](https://github.com/vivekiitb2708/saas-retention-lab) | [Launch](https://vivekiitb2708.github.io/saas-retention-lab/frontend/) | 1,200 fictional customers |
+| [EvalPulse](https://github.com/vivekiitb2708/llm-evaluation-lab-v2) | [Launch](https://vivekiitb2708.github.io/llm-evaluation-lab-v2/web/) | 100 templated cases; source attributed |
+
+## Portfolio website source
+
+The self-contained [portfolio HTML](index.html) includes a searchable gallery, light/dark theme, education, technical toolkit and a printable resume overview. To publish at the account root, copy or import this repository into a public repository named `vivekiitb2708.github.io`, then enable GitHub Pages from main / (root). The website needs no build or runtime dependencies.
+
+[![Portfolio browser tests](https://github.com/vivekiitb2708/vivekiitb2708/actions/workflows/portfolio-browser.yml/badge.svg)](https://github.com/vivekiitb2708/vivekiitb2708/actions/workflows/portfolio-browser.yml)
 
 ## Technical Skills
 
