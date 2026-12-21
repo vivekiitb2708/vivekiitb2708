@@ -4,6 +4,12 @@ IIT Bombay · BS Chemistry | AI evaluation, STEM reasoning and data analytics
 
 [Professional portfolio](https://vivekiitb2708.github.io/) · [Project verification evidence](https://github.com/vivekiitb2708/vivekiitb2708.github.io/blob/main/docs/project-evidence.md)
 
+## Media programming study
+
+[Media QA Lab](https://github.com/vivekiitb2708/vivekiitb2708.github.io/tree/main/media-lab) · [Interactive demo](https://vivekiitb2708.github.io/media-lab/)
+
+How can a reviewer tell whether an export is in sync or a 3D render has changed? These AI-generated Python reference projects demonstrate FFmpeg marker analysis and NumPy image comparisons across ten synthetic cases. My current learning focus is writing and testing media checks independently.
+
 ## Selected work
 
 | Project | Demonstrated scope | Explore |
